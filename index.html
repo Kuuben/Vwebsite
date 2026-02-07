@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message For You ❤️</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="login-section" class="scene">
+            <h2 class="sacramento-text">Enter the Secret Code</h2>
+            <p>Hint: Our special date (MMDD)</p>
+            <input type="password" id="password-input" placeholder="••••">
+            <button class="action-button" onclick="checkPassword()">Unlock ❤️</button>
+        </div>
+
+        <div id="video-section" class="scene" style="display: none;">
+            <video id="myVideo" width="1280" height="720" controls>
+                <source src="your-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-controls">
+                <button class="action-button" onclick="showQuestion()">Click when finished! ✨</button>
+            </div>
+        </div>
+
+        <div id="question-section" class="scene" style="display: none;">
+            <div id="image-container"></div> 
+            <div id="text-container">
+                <div id="question">Will you be my valentine?</div>
+                <div id="options">
+                    <button id="yes-button" class="action-button" onclick="selectOption('yes')">Yes</button>
+                    <button id="no-button" class="action-button" onclick="selectOption('no')">No</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
